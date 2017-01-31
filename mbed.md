@@ -12,6 +12,6 @@
         }
     }
 
-Ubuntu ホストと通信するには、python-serial をインストールして、
+[[Ubuntu]] ホストと通信するには、python-serial をインストールして、
 
 `miniterm.py /dev/ttyACM0 `
