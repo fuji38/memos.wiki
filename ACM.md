@@ -1,0 +1,3 @@
+### usbsacm– USB communication device class ACM driver
+
+The usbsacm driver is a loadable STREAMS and USBA (Solaris USB architecture)-compliant client driver that provides basic asynchronous communication support for USB modems and ISDN terminal adapters that conform to the Universal Serial Bus Communication Device Class **Abstract Control Model** (USB CDC ACM) specification. You can download the USB CDC specification from the USB website at http://www.usb.org/developers/devclass_docs/usbcdc11.pdf. Supported devices include mobile phones and PCMCIA cards which provide modem function by the usb cable. Serial device streams are built with appropriate modules that are pushed atop the usbsacm driver by the autopush(1M) facility.
