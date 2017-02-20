@@ -15,3 +15,7 @@ gstreamer-plugins をあれこれインストールしたが、mp3 ファイル�
 こういう場合は、キャシュデータが悪さをしているらしい。
 ~/.local/share/rhythmbox/ の下を空にしたら、一旦 Rhythmbox のライブラリが空になり、Import し直すことで m4a も開けるようになった。
 
+
+## encfs をインストールする
+sudo yum --enablerepo=epel install fuse-encfs
+
