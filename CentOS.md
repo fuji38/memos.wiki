@@ -7,3 +7,11 @@ Alacarte をインストールする。すると、Sundry の下に Main Menu �
 GStreamer をアンインストールして、nuxリポジトリを追加して、nux版のGStreamerをインストールする。
 
 http://blog.livedoor.jp/r1fb/archives/29137945.html
+
+
+
+## Rhythmbox で m4a を聞く
+gstreamer-plugins をあれこれインストールしたが、mp3 ファイルは再生できても、m4a ファイルが開けなかったりした。
+こういう場合は、キャシュデータが悪さをしているらしい。
+~/.local/share/rhythmbox/ の下を空にしたら、一旦 Rhythmbox のライブラリが空になり、Import し直すことで m4a も開けるようになった。
+
