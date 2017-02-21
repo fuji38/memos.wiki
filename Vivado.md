@@ -4,3 +4,15 @@
 https://forums.xilinx.com/t5/Installation-and-Licensing/Vivado-Xilinx-SDK-Error-Incorrect-Visual-C-Version/m-p/623852#M11610
 
 インストールされているすべての Visual Studio 2012 Visual C++ Runtime を Uninstall して、C:\Xilinx\Vivado\2016.4\tps\win64\vcredist_x64.exe を実行してインストールすること。
+
+## CentOS7 で docnav を動かすには
+以下を追加インストールすればOK
+
+    sudo yum install ld-linux.so.2
+    sudo yum install libstdc++.so.6
+    sudo yum install libfontconfig.so.1
+    sudo yum install libXext.so.6
+    sudo yum install libXrender.so.1
+    sudo yum install libgthread-2.0.so.0
+    sudo yum install libpng12.so.0
+    sudo yum install libSM.so.6
