@@ -5,6 +5,14 @@ https://forums.xilinx.com/t5/Installation-and-Licensing/Vivado-Xilinx-SDK-Error-
 
 インストールされているすべての Visual Studio 2012 Visual C++ Runtime を Uninstall して、C:\Xilinx\Vivado\2016.4\tps\win64\vcredist_x64.exe を実行してインストールすること。
 
+## CentOS7 で FPGA をプログラムするには
+最初はデバイスドライバーがインストールされていないようで、プログラマが認識されない。
+以下のコマンドで、ドライバーをインストールすれば、プログラムできるようになる。
+
+    /opt/Xilinx/Vivado/2016.4/data/xicom/cable_drivers/lin64/install_script/install_drivers
+    sudo ./install_drivers 
+
+
 ## CentOS7 で docnav を動かすには
 以下を追加インストールすればOK
 
