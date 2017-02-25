@@ -21,3 +21,9 @@ sudo yum --enablerepo=epel install fuse-encfs
 
 ## Tomboy から Gnote へのデータの引越し
 ~/.local/share/tomboy の下のファイルを ~/.local/share/gnote にコピーする。
+
+## git-cola をインストールする
+https://git-cola.github.io/downloads.html
+から source の tar.gz をダウンロードする。解答して "make install" で ~/bin に git-cola がインストールされる。
+ただし、このままでは動かなかったりするので、CentOS の software で PyQt4 を追加インストールする。
+
