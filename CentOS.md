@@ -19,3 +19,5 @@ gstreamer-plugins をあれこれインストールしたが、mp3 ファイル�
 ## encfs をインストールする
 sudo yum --enablerepo=epel install fuse-encfs
 
+## Tomboy から Gnote へのデータの引越し
+~/.local/share/tomboy の下のファイルを ~/.local/share/gnote にコピーする。
