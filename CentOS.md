@@ -3,6 +3,17 @@ Alacarte をインストールする。すると、Sundry の下に Main Menu �
 
 `yum install alacarte`
 
+## yumリポジトリにEPELを追加
+この辺を参考に、
+
+http://www.kakiro-web.com/linux/epel-install.html
+
+    % yum install epel-release
+
+そうすると、以下のようなコマンドが使えるようになる。
+* git-cola
+* meld
+
 ## CentOS 7 で mp3 を聞く
 GStreamer をアンインストールして、nuxリポジトリを追加して、nux版のGStreamerをインストールする。
 
@@ -28,6 +39,8 @@ epel リポジトリからインストールできる。
 https://git-cola.github.io/downloads.html
 から source の tar.gz をダウンロードする。解答して "make install" で ~/bin に git-cola がインストールされる。
 ただし、このままでは動かなかったりするので、CentOS の software で PyQt4 を追加インストールする。
+
+_**あるいは、epel を追加すると、yum でインストールできる**_
 
 ## miniterm.py をインストールする
 pyserial をインストールしたら、miniterm.py も一緒にインストールされる。
