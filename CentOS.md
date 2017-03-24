@@ -50,3 +50,8 @@ pyserial をインストールしたら、miniterm.py も一緒にインスト�
 
     % sudo yum install pyserial
 
+## 漢字入力
+ibus-kkc （Japanese Kana Kanji）をインストールするには、
+
+     % yum groupinstall -y "Input Methods"
+
