@@ -62,3 +62,7 @@ ibus-kkc （Japanese Kana Kanji）をインストールするには、
 https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/ch-TigerVNC.html
 
     % sudo yum install tigervnc-server
+
+firewall-config で、Configration を Permanent にして、vnc-server にチェックを入れて、Options --> Reload firewalld
+
+vncserver からの接続で、<IP address>::<Port> を入れる。Port番号は ~/.vnc/<???>.log に書かれている。
