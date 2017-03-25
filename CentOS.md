@@ -31,7 +31,7 @@ TigerVNC (Tiger Virtual Network Computing) は、グラフィカルデスクト�
 https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/ch-TigerVNC.html
 
 ## encfs をインストールする
-epel リポジトリからインストールできる。
+epel リポジトリからインストールできる。このリポジトリを追加しておくと、いろいろなアプリ（git-cola とか）がインストールできる。
 
     % sudo yum --enablerepo=epel install fuse-encfs
 
@@ -50,8 +50,13 @@ pyserial をインストールしたら、miniterm.py も一緒にインスト�
 
     % sudo yum install pyserial
 
-## 漢字入力
+## 漢字入力をインストールする
 ibus-kkc （Japanese Kana Kanji）をインストールするには、
 
      % yum groupinstall -y "Input Methods"
 
+
+## VNC Server をインストールする
+ここを参考に、
+
+https://www.ipentec.com/document/document.aspx?page=linux-centos-7-vncserver-tigervncserver-install
