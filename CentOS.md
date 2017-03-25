@@ -31,7 +31,7 @@ TigerVNC (Tiger Virtual Network Computing) は、グラフィカルデスクト�
 https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/ch-TigerVNC.html
 
 ## encfs をインストールする
-epel リポジトリからインストールできる。このリポジトリを追加しておくと、いろいろなアプリ（git-cola とか）がインストールできる。
+epel リポジトリからインストールできる。
 
     % sudo yum --enablerepo=epel install fuse-encfs
 
@@ -65,4 +65,4 @@ https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/Sy
 
 firewall-config で、Configration を Permanent にして、vnc-server にチェックを入れて、Options --> Reload firewalld
 
-vncserver からの接続で、<IP address>::<Port> を入れる。Port番号は ~/.vnc/<???>.log に書かれている。
+vncserver からの接続で、IP_address::Port を入れる。Port番号は ~/.vnc/???.log に書かれている。
