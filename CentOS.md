@@ -59,4 +59,6 @@ ibus-kkc （Japanese Kana Kanji）をインストールするには、
 ## VNC Server をインストールする
 ここを参考に、
 
-https://www.ipentec.com/document/document.aspx?page=linux-centos-7-vncserver-tigervncserver-install
+https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/ch-TigerVNC.html
+
+    % sudo yum install tigervnc-server
