@@ -5,6 +5,18 @@ https://forums.xilinx.com/t5/Installation-and-Licensing/Vivado-Xilinx-SDK-Error-
 
 インストールされているすべての Visual Studio 2012 Visual C++ Runtime を Uninstall して、C:\Xilinx\Vivado\2016.4\tps\win64\vcredist_x64.exe を実行してインストールすること。
 
+
+## CentOS7 の環境変数
+以下の行を ~/.bash_profile に追加する。
+
+    # Xilinx Vivado
+    export XILINX=/opt/Xilinx
+    export XILINX_VIVADO=$XILINX/Vivado/2016.4
+    export XILINX_SDK=$XILINX/SDK/2016.4
+    export XILINX_DOCNAV=$XILINX/DocNav
+    export PATH=$PATH:$XILINX_VIVADO/bin:$XILINX_SDK/bin:$XILINX_DOCNAV
+
+
 ## CentOS7 で FPGA をプログラムするには
 最初はデバイスドライバーがインストールされていないようで、プログラマが認識されない。
 以下のコマンドで、ドライバーをインストールすれば、プログラムできるようになる。
