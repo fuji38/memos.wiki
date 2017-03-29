@@ -36,3 +36,8 @@ https://forums.xilinx.com/t5/Installation-and-Licensing/Vivado-Xilinx-SDK-Error-
     sudo yum install libgthread-2.0.so.0
     sudo yum install libpng12.so.0
     sudo yum install libSM.so.6
+
+##  Vivado License Manager (VLM) shows my machine HostID as "000000000000"
+eth0, eth1, eth2 以外のネットワーク名に対応していないらしい。詳細はここに、
+
+https://www.xilinx.com/support/answers/60510.html
