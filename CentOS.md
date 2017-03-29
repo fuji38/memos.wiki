@@ -25,10 +25,6 @@ gstreamer-plugins をあれこれインストールしたが、mp3 ファイル�
 こういう場合は、キャシュデータが悪さをしているらしい。
 ~/.local/share/rhythmbox/ の下を空にしたら、一旦 Rhythmbox のライブラリが空になり、Import し直すことで m4a も開けるようになった。
 
-## VNC Server
-TigerVNC (Tiger Virtual Network Computing) は、グラフィカルデスクトップシェアリングのシステムで、他のコンピューターのリモート制御を可能にします。
-
-https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/ch-TigerVNC.html
 
 ## encfs をインストールする
 epel リポジトリからインストールできる。
@@ -57,6 +53,8 @@ ibus-kkc （Japanese Kana Kanji）をインストールするには、
 
 
 ## VNC Server をインストールする
+TigerVNC (Tiger Virtual Network Computing) は、グラフィカルデスクトップシェアリングのシステムで、他のコンピューターのリモート制御を可能にします。
+
 ここを参考に、
 
 https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/ch-TigerVNC.html
