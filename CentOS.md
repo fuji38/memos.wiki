@@ -63,4 +63,10 @@ https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Linux/7/html/Sy
 
 firewall-config で、Configration を Permanent にして、vnc-server にチェックを入れて、Options --> Reload firewalld
 
+/etc/systemd/system にユーザ毎の .serve ファイルを作る。例えば、vncserver-yfuji@.service
+で、その .serve ファイルを編集して <USER> を実際のユーザ名に置き換える。-geometry で画面のサイズを指定してもいい。
+
+    ExecStart=/usr/sbin/runuser -l USER -c "/usr/bin/vncserver %i -geometry 1280x1024"
+
+
 vncserver からの接続で、IP_address::Port を入れる。Port番号は ~/.vnc/???.log に書かれている。
