@@ -34,12 +34,16 @@ epel リポジトリからインストールできる。
 ## Tomboy から Gnote へのデータの引越し
 ~/.local/share/tomboy の下のファイルを ~/.local/share/gnote にコピーする。
 
-## git-cola をインストールする
-https://git-cola.github.io/downloads.html
+## git-cola, gitk をインストールする
+eple リポジトリをインストールした後に、
+
+    % sudo yum install git-cola
+    % sudo yum install gitk
+
+【参考】https://git-cola.github.io/downloads.html
 から source の tar.gz をダウンロードする。解答して "make install" で ~/bin に git-cola がインストールされる。
 ただし、このままでは動かなかったりするので、CentOS の software で PyQt4 を追加インストールする。
 
-_**あるいは、epel を追加すると、yum でインストールできる**_
 
 ## miniterm.py をインストールする
 pyserial をインストールしたら、miniterm.py も一緒にインストールされる。
