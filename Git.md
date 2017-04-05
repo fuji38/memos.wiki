@@ -48,3 +48,8 @@ CR/LF 自動変換をしない
 
     *.jpg binary
     *.png binary
+
+## Origin の場所を変更する
+コマンドで、
+
+    % git remote set-url origin <URL>
