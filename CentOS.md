@@ -74,3 +74,10 @@ firewall-config で、Configration を Permanent にして、vnc-server にチ�
 
 
 vncserver からの接続で、IP_address::Port を入れる。Port番号は ~/.vnc/???.log に書かれている。
+
+
+
+## Microsoft Font をインストールする
+以下から RPM がダウンロードできる。
+
+https://sourceforge.net/projects/mscorefonts2/
