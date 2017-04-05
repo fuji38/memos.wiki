@@ -81,3 +81,11 @@ vncserver からの接続で、IP_address::Port を入れる。Port番号は ~/.
 以下から RPM がダウンロードできる。
 
 https://sourceforge.net/projects/mscorefonts2/
+
+## Python パッケージ管理
+まず、yum で pip をインストールする。そして、パッケージをインストールする。 pyserial などは pip から最新版をインストールしたほうがい。
+
+    ％ sudo yum install python-pip
+    ％ sudo pip install pyserial
+
+
