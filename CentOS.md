@@ -47,8 +47,11 @@ eple リポジトリをインストールした後に、
 
 ## miniterm.py をインストールする
 pyserial をインストールしたら、miniterm.py も一緒にインストールされる。
+yum でインストールするバージョンは古いので、pip でインストールしたほうがいい。
+それから /dev/ttyUSB* にアクセスできるように、group にユーザーを追加しておく。
 
-    % sudo yum install pyserial
+    % sudo pip install pyserial
+    % sudo usermod -a -G dialout $USER
 
 ## 漢字入力をインストールする
 ibus-kkc （Japanese Kana Kanji）をインストールするには、
@@ -85,7 +88,7 @@ https://sourceforge.net/projects/mscorefonts2/
 ## Python パッケージ管理
 まず、yum で pip をインストールする。そして、パッケージをインストールする。 pyserial などは pip から最新版をインストールしたほうがい。
 
-    ％ sudo yum install python-pip
-    ％ sudo pip install pyserial
+    % sudo yum install python-pip
+    % sudo pip install pyserial
 
 
